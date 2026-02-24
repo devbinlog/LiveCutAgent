@@ -1,10 +1,10 @@
-# livecut-agent
+# liveCutAgent
 
 멀티캠 밴드 공연 영상 자동 컷 편집 시스템
 
 ## 개요
 
-오디오 비트/에너지 분석, 비전 기반 어텐션 점수, **자연어 프롬프트 → LLM 파라미터 변환**을 결합하여 멀티캠 영상을 자동으로 편집하는 풀스택 파이프라인입니다.
+오디오 비트/에너지 분석, 비전 기반 어텐션 점수, 자연어 프롬프트 → LLM 파라미터 변환을 결합하여 멀티캠 영상을 자동으로 편집하는 풀스택 파이프라인입니다.
 
 ```
 자연어 프롬프트 ("드럼 강조해줘")
@@ -47,10 +47,10 @@ data/runs/{job_id}/
 
 ## 사전 요구사항
 
-- **Python 3.11+**
-- **Node.js 20+**
-- **FFmpeg** — `brew install ffmpeg` (macOS) / `apt install ffmpeg` (Linux)
-- **uv** (권장) — `curl -Lsf https://astral.sh/uv/install.sh | sh`
+- Python 3.11+
+- Node.js 20+
+- FFmpeg — `brew install ffmpeg` (macOS) / `apt install ffmpeg` (Linux)
+- uv (권장) — `curl -Lsf https://astral.sh/uv/install.sh | sh`
 
 ---
 
@@ -118,7 +118,7 @@ livecut eval \
 
 ## LLM 구현 원리
 
-LiveCut Agent에서 LLM(Claude)은 **자연어 편집 지시 → 파라미터 변환기**로 동작합니다.
+LiveCut Agent에서 LLM(Claude)은 자연어 편집 지시 → 파라미터 변환기로 동작합니다.
 
 ### 2-tier 파싱
 

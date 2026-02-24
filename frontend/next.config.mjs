@@ -4,11 +4,11 @@ const nextConfig = {
     return [
       {
         source: "/api/:path*",
-        destination: "http://localhost:8100/api/:path*",
+        destination: "http://localhost:8001/api/:path*",
       },
       {
         source: "/ws/:path*",
-        destination: "http://localhost:8100/ws/:path*",
+        destination: "http://localhost:8001/ws/:path*",
       },
     ];
   },
